@@ -1,0 +1,9 @@
+{
+  "name": "英音口语教练",
+  "short_name": "英音教练",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F7F2E8",
+  "theme_color": "#F7F2E8",
+  "description": "英式英语口语练习与逐句复盘"
+}
